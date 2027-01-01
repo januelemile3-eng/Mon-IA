@@ -1,0 +1,27 @@
+{
+  "format": "memoria.record.v1",
+  "id": "conversation-2027-01-01-centre-memoire-universel",
+  "title": "Création du centre de mémoire universel pour les IA",
+  "kind": "conversation",
+  "tags": [
+    "projet:memoria",
+    "type:discussion",
+    "objectif:memoire-universelle",
+    "stockage:cloud",
+    "acces:site-web-et-ia",
+    "format:json",
+    "classification:casquettes",
+    "cout:recherche-minimal",
+    "plateforme:independant-ia"
+  ],
+  "content": "L'utilisateur demande la création d'une page web permettant d'enregistrer des informations depuis une discussion ChatGPT ou depuis une discussion accessible par lien, afin de les stocker avec plusieurs casquettes et de les retrouver facilement par n'importe quelle IA, dans un format universel. Il souhaite une page dédiée pour chaque discussion qu'il désignera. Le stockage choisi est cloud et l'accès souhaité est à la fois depuis le site web et directement depuis les IA. Il demande de minimiser l'utilisation de crédits lors de la recherche et de la récupération des données. Exigences de conception : données structurées et portables, identifiants stables, casquettes multiples, recherche légère, export universel, fiches de discussion séparées. Limite technique explicitée : une page web ne peut pas lire automatiquement les conversations privées ChatGPT ; il faut une discussion publiquement accessible, un export ou le contenu fourni. L'application doit donc permettre de créer une fiche complète par discussion à partir du contexte disponible ou d'un export.",
+  "source_url": null,
+  "metadata": {
+    "schema": "memoria.record.v1",
+    "language": "fr",
+    "conversation_date": "2027-01-01",
+    "source": "conversation actuelle",
+    "completeness": "synthese du contexte disponible, pas transcription integrale",
+    "status": "initial"
+  }
+}
